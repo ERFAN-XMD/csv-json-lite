@@ -1,0 +1,23 @@
+{
+  "name": "csv-json-lite",
+  "version": "1.0.0",
+  "description": "Convert CSV to JSON and JSON to CSV with quoted-field support.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "csv",
+    "json",
+    "data",
+    "nodejs",
+    "converter"
+  ],
+  "author": "Erfan Ahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
